@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class Waypoints : MonoBehaviour
 {
-    public Transform[] waypoints;
+    public static Transform[] waypoints;
 
    
    private void Awake()
